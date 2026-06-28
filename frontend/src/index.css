@@ -1,0 +1,8 @@
+/* Global resets beyond what MUI CssBaseline handles */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f5f7fa;
+}

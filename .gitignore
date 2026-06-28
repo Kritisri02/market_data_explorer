@@ -1,0 +1,14 @@
+# Python
+python-service/venv/
+python-service/__pycache__/
+python-service/*.pyc
+python-service/latest.feather
+
+# Node
+backend/node_modules/
+frontend/node_modules/
+backend/uploads/
+
+# Misc
+.env
+.DS_Store
