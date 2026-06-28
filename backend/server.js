@@ -10,7 +10,7 @@ const marketRoutes = require("./routes/market");
 const app = express();
 const PORT = 4000;
 
-app.use(cors());
+app.use(cors({ origin: "*" }));
 app.use(express.json());
 
 // Health check
